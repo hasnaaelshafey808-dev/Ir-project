@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "title": "Probabilistic Relevance Ranking with BM25 for Scientific Abstracts",
+    "author": "Reem Haddad",
+    "year": 2019,
+    "keywords": [
+      "bm25",
+      "ranking",
+      "probabilistic retrieval"
+    ],
+    "abstract": "We study the Okapi BM25 ranking function on a collection of scientific abstracts. Term frequency saturation and document length normalization are analysed, and the effect of the k1 and b parameters on ranking quality is measured."
+  },
+  {
+    "id": 2,
+    "title": "A Comparison of TF-IDF and Cosine Similarity for Document Retrieval",
+    "author": "Omar Fathy",
+    "year": 2017,
+    "keywords": [
+      "tf-idf",
+      "cosine similarity",
+      "vector space model"
+    ],
+    "abstract": "The vector space model represents documents and queries as weighted term vectors. We compare tf-idf weighting with cosine similarity against raw frequency scoring and report gains in retrieval effectiveness."
+  },
+  {
+    "id": 3,
+    "title": "Boolean Retrieval Revisited: Strengths and Limits for Expert Searchers",
+    "author": "Salma Nabil",
+    "year": 2015,
+    "keywords": [
+      "boolean retrieval",
+      "expert search",
+      "systematic review"
+    ],
+    "abstract": "Boolean queries with AND, OR and NOT remain popular among librarians and expert searchers. This paper discusses precision control, the lack of ranking, and why Boolean retrieval persists in systematic reviews."
+  },
+  {
+    "id": 4,
+    "title": "Building Positional Inverted Indexes for Phrase Search",
+    "author": "Karim Adel",
+    "year": 2016,
+    "keywords": [
+      "inverted index",
+      "phrase search",
+      "positional index"
+    ],
+    "abstract": "A positional inverted index stores the positions of each term in every document. We show how phrase queries are answered by intersecting posting lists and checking consecutive positions."
+  },
+  {
+    "id": 5,
+    "title": "Stemming and Stop-Word Removal: Effects on Retrieval Quality",
+    "author": "Mona Samir",
+    "year": 2018,
+    "keywords": [
+      "stemming",
+      "stop words",
+      "preprocessing"
+    ],
+    "abstract": "We measure the impact of the Porter stemmer and stop-word removal on retrieval quality. Stemming improves recall by conflating word variants, while stop-word removal reduces index size."
+  },
+  {
+    "id": 6,
+    "title": "Evaluating Search Systems with Precision and Recall",
+    "author": "Hana Yasser",
+    "year": 2016,
+    "keywords": [
+      "evaluation",
+      "precision",
+      "recall"
+    ],
+    "abstract": "Precision and recall are the classical measures for evaluating retrieval systems. We explain how relevance judgments are collected and how the two measures trade off against each other."
+  },
+  {
+    "id": 7,
+    "title": "Wildcard and Truncation Queries in Digital Libraries",
+    "author": "Tarek Mansour",
+    "year": 2014,
+    "keywords": [
+      "truncation",
+      "wildcard queries",
+      "digital libraries"
+    ],
+    "abstract": "Truncation lets users search for word families such as manage, manager and management with a single pattern. We describe prefix expansion over the vocabulary and its effect on recall."
+  },
+  {
+    "id": 8,
+    "title": "Field-Based Search in Bibliographic Databases",
+    "author": "Nada Ashraf",
+    "year": 2020,
+    "keywords": [
+      "field search",
+      "metadata",
+      "bibliographic databases"
+    ],
+    "abstract": "Academic search engines let users restrict a query to the title, author, abstract or keyword fields. We describe indexing strategies that keep separate fields searchable."
+  },
+  {
+    "id": 9,
+    "title": "Document Length Normalization in Probabilistic Retrieval",
+    "author": "Reem Haddad",
+    "year": 2021,
+    "keywords": [
+      "length normalization",
+      "bm25",
+      "probabilistic retrieval"
+    ],
+    "abstract": "Long documents contain more terms and can be unfairly favoured by ranking functions. We show that pivoted and BM25 length normalization reduce this bias on abstracts of varying length."
+  },
+  {
+    "id": 10,
+    "title": "Neural Ranking Models for Academic Search",
+    "author": "Youssef Gamal",
+    "year": 2023,
+    "keywords": [
+      "neural ranking",
+      "academic search",
+      "deep learning"
+    ],
+    "abstract": "Neural ranking models learn representations of queries and documents. We compare them with BM25 on academic search tasks and find that lexical baselines remain competitive on short abstracts."
+  },
+  {
+    "id": 11,
+    "title": "Query Expansion Using Thesauri for Scientific Literature",
+    "author": "Laila Hosny",
+    "year": 2018,
+    "keywords": [
+      "query expansion",
+      "thesaurus",
+      "scientific literature"
+    ],
+    "abstract": "Query expansion adds related terms to the user query to improve recall. We evaluate thesaurus based expansion on scientific literature collections."
+  },
+  {
+    "id": 12,
+    "title": "Relevance Feedback in Vector Space Retrieval",
+    "author": "Omar Fathy",
+    "year": 2019,
+    "keywords": [
+      "relevance feedback",
+      "rocchio",
+      "vector space model"
+    ],
+    "abstract": "Relevance feedback lets the user mark documents as relevant. The Rocchio algorithm moves the query vector toward relevant documents and improves ranking in the vector space model."
+  },
+  {
+    "id": 13,
+    "title": "Citation Management and BibTeX Export in Research Tools",
+    "author": "Dina Wael",
+    "year": 2022,
+    "keywords": [
+      "bibtex",
+      "citation management",
+      "research tools"
+    ],
+    "abstract": "Researchers collect references while searching. We describe export of selected search results as BibTeX entries so they can be used with LaTeX writing tools."
+  },
+  {
+    "id": 14,
+    "title": "Search Interface Design for Digital Libraries",
+    "author": "Dina Wael",
+    "year": 2020,
+    "keywords": [
+      "user interface",
+      "search history",
+      "digital libraries"
+    ],
+    "abstract": "Good search interfaces expose filters, search history and result lists. A user study shows that year filters and saved queries speed up literature search."
+  },
+  {
+    "id": 15,
+    "title": "Efficient Index Compression for Large Collections",
+    "author": "Karim Adel",
+    "year": 2017,
+    "keywords": [
+      "index compression",
+      "inverted index",
+      "efficiency"
+    ],
+    "abstract": "Inverted indexes for large collections require compression. We study gap encoding and variable byte codes for posting lists and their effect on query speed."
+  },
+  {
+    "id": 16,
+    "title": "Tokenization Challenges in Scientific Text",
+    "author": "Mona Samir",
+    "year": 2021,
+    "keywords": [
+      "tokenization",
+      "scientific text",
+      "preprocessing"
+    ],
+    "abstract": "Scientific text contains formulas, hyphenated terms and abbreviations that complicate tokenization. We propose simple rules that improve the quality of the index terms."
+  },
+  {
+    "id": 17,
+    "title": "Test Collections and Relevance Judgments for Retrieval Evaluation",
+    "author": "Hana Yasser",
+    "year": 2018,
+    "keywords": [
+      "test collections",
+      "relevance judgments",
+      "evaluation"
+    ],
+    "abstract": "Building a test collection requires documents, queries and relevance judgments. We discuss pooling and the cost of judging, and how recall can be estimated."
+  },
+  {
+    "id": 18,
+    "title": "Learning to Rank for Academic Paper Recommendation",
+    "author": "Youssef Gamal",
+    "year": 2024,
+    "keywords": [
+      "learning to rank",
+      "recommendation",
+      "academic papers"
+    ],
+    "abstract": "We use learning to rank to recommend academic papers to researchers. Features include BM25 scores, citation counts and publication year."
+  },
+  {
+    "id": 19,
+    "title": "Tuning BM25 Parameters k1 and b on Small Collections",
+    "author": "Reem Haddad",
+    "year": 2023,
+    "keywords": [
+      "bm25",
+      "parameter tuning",
+      "small collections"
+    ],
+    "abstract": "On small collections the choice of k1 and b matters. A grid search over both parameters shows that moderate saturation with partial length normalization gives the best precision."
+  },
+  {
+    "id": 20,
+    "title": "Information Retrieval Models: A Survey of Boolean, Vector and Probabilistic Approaches",
+    "author": "Salma Nabil",
+    "year": 2016,
+    "keywords": [
+      "information retrieval",
+      "survey",
+      "retrieval models"
+    ],
+    "abstract": "This survey compares the Boolean model, the vector space model and probabilistic models. We highlight when each model is preferable and how they are evaluated."
+  },
+  {
+    "id": 21,
+    "title": "Managing Research Data with Metadata Schemas",
+    "author": "Nada Ashraf",
+    "year": 2019,
+    "keywords": [
+      "research data management",
+      "metadata",
+      "schemas"
+    ],
+    "abstract": "Managing research data requires consistent metadata. We discuss schemas for authors, titles, years and keywords, and how managers of repositories enforce them."
+  },
+  {
+    "id": 22,
+    "title": "Temporal Filtering of Search Results by Publication Year",
+    "author": "Laila Hosny",
+    "year": 2022,
+    "keywords": [
+      "year filter",
+      "temporal search",
+      "filtering"
+    ],
+    "abstract": "Users often care only about recent work. We study year range filters in academic search and show that they reduce the result list while keeping relevant papers."
+  },
+  {
+    "id": 23,
+    "title": "Phrase Queries and Proximity Search in Full-Text Retrieval",
+    "author": "Tarek Mansour",
+    "year": 2015,
+    "keywords": [
+      "phrase search",
+      "proximity search",
+      "full-text retrieval"
+    ],
+    "abstract": "Phrase queries require exact adjacency of terms while proximity queries allow a window. Both rely on positional information stored in the inverted index."
+  },
+  {
+    "id": 24,
+    "title": "Cosine Similarity Normalization and Its Effect on Ranking",
+    "author": "Omar Fathy",
+    "year": 2020,
+    "keywords": [
+      "cosine similarity",
+      "normalization",
+      "ranking"
+    ],
+    "abstract": "Cosine normalization removes the advantage of long documents in the vector space model. We analyse how normalization changes the ranking of short and long abstracts."
+  },
+  {
+    "id": 25,
+    "title": "Search Engine Usability Study with Graduate Students",
+    "author": "Dina Wael",
+    "year": 2018,
+    "keywords": [
+      "usability",
+      "search engines",
+      "user study"
+    ],
+    "abstract": "We report a usability study of search engines with graduate students. Participants preferred systems that offered Boolean operators together with ranked results."
+  }
+]
